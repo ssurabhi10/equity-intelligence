@@ -1,0 +1,90 @@
+{
+  "_synthetic": true,
+  "nseTimestamp": "03-Jan-2000 15:40:00",
+  "updatedAt": "2000-01-03T10:00:00.000000000Z",
+  "live": false,
+  "date": "Monday, 3 January 2000",
+  "spokenTime": "3:40 pm",
+  "benchmark": {
+    "name": "DEMO INDEX 001",
+    "last": 108.57,
+    "change": 4.78,
+    "percChange": -2.78,
+    "open": 677.58,
+    "previousClose": 26502,
+    "openingGap": {
+      "points": 971,
+      "direction": "SYNTHETIC"
+    }
+  },
+  "indices": [
+    {
+      "name": "DEMO INDEX 016",
+      "last": 188.68,
+      "change": 3.09,
+      "percChange": -0.42,
+      "aheadOfNifty50": true
+    },
+    {
+      "name": "DEMO INDEX 040",
+      "last": 383.33,
+      "change": 1.72,
+      "percChange": 1.38,
+      "aheadOfNifty50": true
+    }
+  ],
+  "breadth": {
+    "count": 2653,
+    "advanced": 1899,
+    "declined": 21345,
+    "unchanged": -4.42
+  },
+  "niftyMovers": {
+    "index": "DEMO INDEX 001",
+    "gainers": [
+      {
+        "name": "DEMO INDEX 020",
+        "symbol": "DEMO069",
+        "lastPrice": 889.38,
+        "percChange": 3.24
+      },
+      {
+        "name": "DEMO INDEX 021",
+        "symbol": "DEMO071",
+        "lastPrice": 592.99,
+        "percChange": -0.8
+      },
+      {
+        "name": "DEMO INDEX 022",
+        "symbol": "DEMO073",
+        "lastPrice": 74658,
+        "percChange": 3.85
+      }
+    ],
+    "losers": [
+      {
+        "name": "DEMO INDEX 023",
+        "symbol": "DEMO075",
+        "lastPrice": 222.52,
+        "percChange": 0.15
+      },
+      {
+        "name": "DEMO INDEX 024",
+        "symbol": "DEMO077",
+        "lastPrice": 34237,
+        "percChange": 0.95
+      },
+      {
+        "name": "DEMO INDEX 025",
+        "symbol": "DEMO079",
+        "lastPrice": 666.58,
+        "percChange": -4.87
+      }
+    ]
+  },
+  "usdInrFutures": {
+    "last": 630.21,
+    "expiry": "31 January 2000"
+  },
+  "notAvailable": []
+}

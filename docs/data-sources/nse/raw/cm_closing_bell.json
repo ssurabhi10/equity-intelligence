@@ -1,0 +1,162 @@
+{
+  "_synthetic": true,
+  "nseTimestamp": "03-Jan-2000 15:40:00",
+  "updatedAt": "2000-01-03T10:00:00.000000000Z",
+  "final": true,
+  "date": "Monday, 3 January 2000",
+  "time": "15:40",
+  "spokenTime": "3:40 pm",
+  "hook": {
+    "name": "DEMO INDEX 001",
+    "last": 632.42,
+    "change": -0.69,
+    "percChange": 0.4,
+    "previousClose": 67768,
+    "open": 719.75,
+    "high": 510.61,
+    "low": 69413,
+    "highVsPreviousClose": 741.98,
+    "lowVsPreviousClose": 6,
+    "closeBelowHigh": 680.69,
+    "closeAboveLow": 568.16,
+    "dayRange": 697.1
+  },
+  "scoreboard": [
+    {
+      "name": "DEMO INDEX 016",
+      "last": 229.08,
+      "change": 0.58,
+      "percChange": -2.08
+    },
+    {
+      "name": "DEMO INDEX 017",
+      "last": 408.38,
+      "change": 3.77,
+      "percChange": -1.46
+    },
+    {
+      "name": "DEMO INDEX 018",
+      "last": 871.5,
+      "change": 0.33,
+      "percChange": -3.8
+    }
+  ],
+  "sectors": {
+    "count": 23,
+    "rose": 0,
+    "fell": 11,
+    "unchanged": 0,
+    "villain": {
+      "name": "DEMO INDEX 019",
+      "last": 591.96,
+      "change": -0.72,
+      "percChange": -2.64
+    }
+  },
+  "breadth": {
+    "count": 2653,
+    "advanced": 48849,
+    "declined": 13136,
+    "unchanged": 1.87
+  },
+  "niftyMovers": {
+    "index": "DEMO INDEX 001",
+    "gainers": [
+      {
+        "name": "DEMO INDEX 020",
+        "symbol": "DEMO069",
+        "lastPrice": 460.09,
+        "percChange": -2
+      },
+      {
+        "name": "DEMO INDEX 021",
+        "symbol": "DEMO071",
+        "lastPrice": 150.3,
+        "percChange": -2.24
+      },
+      {
+        "name": "DEMO INDEX 022",
+        "symbol": "DEMO073",
+        "lastPrice": 78054,
+        "percChange": -2.78
+      }
+    ],
+    "losers": [
+      {
+        "name": "DEMO INDEX 023",
+        "symbol": "DEMO075",
+        "lastPrice": 683.68,
+        "percChange": 0.31
+      },
+      {
+        "name": "DEMO INDEX 024",
+        "symbol": "DEMO077",
+        "lastPrice": 42699,
+        "percChange": -0.24
+      },
+      {
+        "name": "DEMO INDEX 025",
+        "symbol": "DEMO079",
+        "lastPrice": 942.41,
+        "percChange": 0.59
+      }
+    ]
+  },
+  "mostActive": {
+    "byValue": [
+      {
+        "name": "DEMO INDEX 026",
+        "symbol": "DEMO020",
+        "lastPrice": 869.45,
+        "percChange": 1.48,
+        "valueCrore": 274.07
+      },
+      {
+        "name": "DEMO INDEX 027",
+        "symbol": "DEMO021",
+        "lastPrice": 588.3,
+        "percChange": 3.29,
+        "valueCrore": 737.14
+      }
+    ],
+    "byVolume": [
+      {
+        "name": "DEMO INDEX 028",
+        "symbol": "DEMO023",
+        "lastPrice": 415.78,
+        "percChange": -4.42,
+        "volume": 849.23,
+        "volumeUnit": "crore shares"
+      },
+      {
+        "name": "DEMO INDEX 029",
+        "symbol": "DEMO084",
+        "lastPrice": 528.03,
+        "percChange": -0.63,
+        "volume": 407.88,
+        "volumeUnit": "crore shares"
+      }
+    ]
+  },
+  "fiftyTwoWeek": {
+    "period": "52-week",
+    "newHighs": 39,
+    "newLows": 92,
+    "highs": [
+      {
+        "name": "DEMO INDEX 028",
+        "symbol": "DEMO023",
+        "lastPrice": 513.47,
+        "percChange": 0.23,
+        "belowHighPct": -0.01
+      },
+      {
+        "name": "DEMO INDEX 030",
+        "symbol": "DEMO086",
+        "lastPrice": 501.41,
+        "percChange": 0.77,
+        "belowHighPct": -3.93
+      }
+    ]
+  }
+}

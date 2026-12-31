@@ -1,0 +1,43 @@
+{
+  "_synthetic": true,
+  "index": "DEMO INDEX 001",
+  "date": "2000-01-08",
+  "close": 885.42,
+  "pe": {
+    "current": 636.44,
+    "min": 170.38,
+    "min_date": "2000-01-04",
+    "max": 302.17,
+    "max_date": "2000-01-07",
+    "median": 339.39,
+    "mean": 844.75,
+    "percentile": 1.21,
+    "observations": 494
+  },
+  "pb": {
+    "current": 676.76,
+    "min": 458.22,
+    "min_date": "2000-01-03",
+    "max": 239.02,
+    "max_date": "2000-01-16",
+    "median": 930.37,
+    "mean": 848.06,
+    "percentile": 0.07,
+    "observations": 494
+  },
+  "div_yield_pct": {
+    "current": 787.99,
+    "min": 956.73,
+    "min_date": "2000-01-25",
+    "max": 352.99,
+    "max_date": "2000-01-06",
+    "median": 731.61,
+    "mean": 914.23,
+    "percentile": -1.66,
+    "observations": 494
+  },
+  "window_from": "2000-01-04",
+  "window_to": "2000-01-28",
+  "trading_days": 494,
+  "method": "Ratios are as published by NSE in the daily indices file. percentile = share of trading days in the window on which the ratio was lower than the current value. The window is limited to the dates shown; it is not a long-term valuation history."
+}

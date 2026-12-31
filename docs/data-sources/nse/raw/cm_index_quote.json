@@ -1,0 +1,37 @@
+{
+  "_synthetic": true,
+  "nseTimestamp": "03-Jan-2000 15:40:00",
+  "updatedAt": "2000-01-03T10:00:00.000000000Z",
+  "group": "derivatives",
+  "index": {
+    "indexName": "DEMO INDEX 001",
+    "last": 212.05,
+    "previousClose": 57629,
+    "change": -4.6,
+    "percChange": -2.7,
+    "open": 636.75,
+    "high": 886.17,
+    "low": 84301,
+    "indicativeClose": 298.91,
+    "yearHigh": 810.56,
+    "yearLow": 393.97,
+    "timeVal": "03-Jan-2000 15:40:00",
+    "comparisons": {
+      "oneWeekAgo": {
+        "baseDate": "17-Jan-2000",
+        "baseValue": 274.14,
+        "changePct": 2.22
+      },
+      "oneMonthAgo": {
+        "baseDate": "19-Jan-2000",
+        "baseValue": 406.53,
+        "changePct": 4.85
+      },
+      "oneYearAgo": {
+        "baseDate": "07-Jan-2000",
+        "baseValue": 743.5,
+        "changePct": -0.4
+      }
+    }
+  }
+}

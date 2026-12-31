@@ -1,0 +1,55 @@
+{
+  "_synthetic": true,
+  "symbol": "DEMO005",
+  "from_date": "2000-01-12",
+  "to_date": "2000-01-12",
+  "trading_days": 22,
+  "source": "in-memory-cache",
+  "query_ms": 0,
+  "summary": {
+    "avg_daily_vol": 28284,
+    "period_high": 25933,
+    "period_low": 967.87,
+    "return_pct": 1.03,
+    "first_close": 528.77,
+    "last_close": 601.24
+  },
+  "chunk_months": 1,
+  "next_end_date": "2000-01-16",
+  "data": [
+    {
+      "symbol": "DEMO005",
+      "series": "EQ",
+      "ltp": 663.8,
+      "open": 36256,
+      "high": 2753,
+      "low": 17420,
+      "close": 206.96,
+      "prevClose": 69074,
+      "volume": 19980,
+      "totalTradedValue": 86194,
+      "ch52WeekHigh": 0,
+      "ch52WeekLow": 0,
+      "mktType": "N",
+      "deliveryQty": 0,
+      "date": "2000-01-25"
+    },
+    {
+      "symbol": "DEMO005",
+      "series": "EQ",
+      "ltp": 308.48,
+      "open": 220.16,
+      "high": 319.88,
+      "low": 627.46,
+      "close": 611.86,
+      "prevClose": 484.75,
+      "volume": 63730,
+      "totalTradedValue": 160.15,
+      "ch52WeekHigh": 0,
+      "ch52WeekLow": 0,
+      "mktType": "N",
+      "deliveryQty": 0,
+      "date": "2000-01-24"
+    }
+  ]
+}

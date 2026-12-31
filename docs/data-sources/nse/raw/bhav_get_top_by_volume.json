@@ -1,0 +1,49 @@
+{
+  "_synthetic": true,
+  "date": "2000-01-19",
+  "requested_date": "2000-01-27",
+  "sort_by": "traded_value",
+  "count": 5,
+  "stocks": [
+    {
+      "pct_change": -3.3,
+      "volume": 5785,
+      "symbol": "DEMO019",
+      "traded_value": 592.17,
+      "close": 918.87,
+      "series": "EQ"
+    },
+    {
+      "pct_change": -3.51,
+      "volume": 22994,
+      "symbol": "DEMO020",
+      "traded_value": 533.29,
+      "close": 437.15,
+      "series": "EQ"
+    },
+    {
+      "pct_change": -2.12,
+      "volume": 72677,
+      "symbol": "DEMO021",
+      "traded_value": 485.13,
+      "close": 963.78,
+      "series": "EQ"
+    },
+    {
+      "pct_change": -3.87,
+      "volume": 65547,
+      "symbol": "DEMO022",
+      "traded_value": 84970,
+      "close": 87900,
+      "series": "EQ"
+    },
+    {
+      "pct_change": -0.76,
+      "volume": 83350,
+      "symbol": "DEMO023",
+      "traded_value": 562.35,
+      "close": 650.56,
+      "series": "EQ"
+    }
+  ]
+}

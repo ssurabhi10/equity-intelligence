@@ -1,0 +1,110 @@
+{
+  "_synthetic": true,
+  "segment": "allSec",
+  "gainersUpdatedAt": "2000-01-03T10:00:00.000000000Z",
+  "losersUpdatedAt": "2000-01-03T10:00:00.000000000Z",
+  "gainers": [
+    {
+      "symbol": "DEMO103",
+      "series": "EQ",
+      "ltp": 573.49,
+      "prev_price": 765.31,
+      "net_price": 861.33,
+      "perChange": 3.5,
+      "trade_quantity": "18.57 L",
+      "turnover": "24.59 L"
+    },
+    {
+      "symbol": "DEMO104",
+      "series": "EQ",
+      "ltp": 664.11,
+      "prev_price": 957.19,
+      "net_price": 854.65,
+      "perChange": 3.65,
+      "trade_quantity": "50.38 L",
+      "turnover": "3.49 Cr"
+    },
+    {
+      "symbol": "DEMO023",
+      "series": "EQ",
+      "ltp": 469.3,
+      "prev_price": 877.63,
+      "net_price": 779.24,
+      "perChange": 0.69,
+      "trade_quantity": "41.24 L",
+      "turnover": "25.28 Cr"
+    },
+    {
+      "symbol": "DEMO020",
+      "series": "EQ",
+      "ltp": 691.22,
+      "prev_price": 632.05,
+      "net_price": 165.96,
+      "perChange": 0.01,
+      "trade_quantity": "79.49 L",
+      "turnover": "21.22 Cr"
+    },
+    {
+      "symbol": "DEMO105",
+      "series": "EQ",
+      "ltp": 51,
+      "prev_price": 475.67,
+      "net_price": 642.82,
+      "perChange": 0.04,
+      "trade_quantity": "23.21 L",
+      "turnover": "65.74 Cr"
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "DEMO106",
+      "series": "EQ",
+      "ltp": 236.65,
+      "prev_price": 459.38,
+      "net_price": 61,
+      "perChange": -1.89,
+      "trade_quantity": "92.65 L",
+      "turnover": "69.85 Cr"
+    },
+    {
+      "symbol": "DEMO107",
+      "series": "EQ",
+      "ltp": 226.36,
+      "prev_price": 821.93,
+      "net_price": 392.07,
+      "perChange": -0.75,
+      "trade_quantity": "50.25 L",
+      "turnover": "96.23 K"
+    },
+    {
+      "symbol": "DEMO022",
+      "series": "EQ",
+      "ltp": 37927,
+      "prev_price": 49451,
+      "net_price": 169.3,
+      "perChange": 0.63,
+      "trade_quantity": "98.65 L",
+      "turnover": "57.26 Cr"
+    },
+    {
+      "symbol": "DEMO108",
+      "series": "EQ",
+      "ltp": 372.13,
+      "prev_price": 352.68,
+      "net_price": 729.87,
+      "perChange": -2.07,
+      "trade_quantity": "79.25 K",
+      "turnover": "15.09 L"
+    },
+    {
+      "symbol": "DEMO109",
+      "series": "EQ",
+      "ltp": 472.61,
+      "prev_price": 243.65,
+      "net_price": 83,
+      "perChange": -1.95,
+      "trade_quantity": "18.79 L",
+      "turnover": "27.62 Cr"
+    }
+  ]
+}

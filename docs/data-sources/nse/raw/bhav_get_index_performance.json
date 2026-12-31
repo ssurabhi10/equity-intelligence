@@ -1,0 +1,57 @@
+{
+  "_synthetic": true,
+  "index": "DEMO INDEX 001",
+  "date": "2000-01-01",
+  "close": 677.03,
+  "returns": {
+    "1D": {
+      "return_pct": -0.28,
+      "points_change": -3.61,
+      "basis": "NSE published"
+    },
+    "1W": {
+      "return_pct": 1.59,
+      "base_date": "2000-01-07",
+      "base_close": 427.8
+    },
+    "1M": {
+      "return_pct": -3.44,
+      "base_date": "2000-01-10",
+      "base_close": 340.2
+    },
+    "3M": {
+      "return_pct": 2.62,
+      "base_date": "2000-01-20",
+      "base_close": 425.56
+    },
+    "6M": {
+      "return_pct": -4.77,
+      "base_date": "2000-01-11",
+      "base_close": 844.45
+    },
+    "1Y": {
+      "return_pct": -4.23,
+      "base_date": "2000-01-19",
+      "base_close": 768.19
+    },
+    "2Y": {
+      "return_pct": -0.79,
+      "base_date": "2000-01-11",
+      "base_close": 969.58
+    }
+  },
+  "high_low_52w": {
+    "high": 667.23,
+    "high_date": "2000-01-13",
+    "low": 561.03,
+    "low_date": "2000-01-08",
+    "pct_below_high": 4.38,
+    "pct_above_low": -3.74,
+    "basis": "intraday high/low",
+    "window_from": "2000-01-11",
+    "window_to": "2000-01-08",
+    "trading_days": 246,
+    "complete_52_weeks": true
+  },
+  "method": "Period returns are close-to-close price change vs the last trading day on or before the period start (base_date). Not annualised. Dividends not included."
+}

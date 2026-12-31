@@ -1,0 +1,73 @@
+{
+  "_synthetic": true,
+  "date": "2000-01-25",
+  "period": "1D",
+  "basis": "NSE published 1-day change",
+  "scope": "equity indices",
+  "indices_ranked": 146,
+  "indices_excluded": 0,
+  "gainers": [
+    {
+      "index": "DEMO INDEX 006",
+      "close": 899.79,
+      "return_pct": 1.99,
+      "points_change": 0.87
+    },
+    {
+      "index": "DEMO INDEX 007",
+      "close": 301.35,
+      "return_pct": -2.37,
+      "points_change": -3.77
+    },
+    {
+      "index": "DEMO INDEX 008",
+      "close": 688.62,
+      "return_pct": 3.88,
+      "points_change": 2.21
+    },
+    {
+      "index": "DEMO INDEX 009",
+      "close": 421.86,
+      "return_pct": -3.49,
+      "points_change": 1.04
+    },
+    {
+      "index": "DEMO INDEX 010",
+      "close": 53688,
+      "return_pct": 2.43,
+      "points_change": 1.29
+    }
+  ],
+  "losers": [
+    {
+      "index": "DEMO INDEX 011",
+      "close": 838.79,
+      "return_pct": -2.44,
+      "points_change": -3.89
+    },
+    {
+      "index": "DEMO INDEX 012",
+      "close": 341.64,
+      "return_pct": -3.17,
+      "points_change": -2.62
+    },
+    {
+      "index": "DEMO INDEX 013",
+      "close": 984.72,
+      "return_pct": 4.45,
+      "points_change": 1.11
+    },
+    {
+      "index": "DEMO INDEX 014",
+      "close": 350.88,
+      "return_pct": 3.49,
+      "points_change": -1.93
+    },
+    {
+      "index": "DEMO INDEX 015",
+      "close": 789.23,
+      "return_pct": -0.6,
+      "points_change": -2.91
+    }
+  ]
+}

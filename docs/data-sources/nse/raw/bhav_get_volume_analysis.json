@@ -1,0 +1,48 @@
+{
+  "_synthetic": true,
+  "symbol": "DEMO030",
+  "days_analysed": 30,
+  "avg_volume": 15846,
+  "max_volume": 42641,
+  "min_volume": 99199,
+  "last_volume": 49870,
+  "last_vs_avg_pct": 2.22,
+  "volume_spike_days": 0,
+  "recent_5_days": [
+    {
+      "date": "2000-01-05",
+      "volume": 75038,
+      "vs_avg_pct": 4.31,
+      "close": 631.17,
+      "pct_change": -1.04
+    },
+    {
+      "date": "2000-01-21",
+      "volume": 22388,
+      "vs_avg_pct": -0.21,
+      "close": 951.78,
+      "pct_change": -3.78
+    },
+    {
+      "date": "2000-01-18",
+      "volume": 60458,
+      "vs_avg_pct": 4.07,
+      "close": 36585,
+      "pct_change": 3.88
+    },
+    {
+      "date": "2000-01-12",
+      "volume": 90548,
+      "vs_avg_pct": 1.98,
+      "close": 136.55,
+      "pct_change": 2.05
+    },
+    {
+      "date": "2000-01-22",
+      "volume": 22193,
+      "vs_avg_pct": -1.88,
+      "close": 33389,
+      "pct_change": -4.16
+    }
+  ]
+}

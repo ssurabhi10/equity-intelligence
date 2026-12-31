@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.next/
+out/
+.turbo/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Uploads & local data (user financial data must never enter git)
+uploads/
+data/
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Test/coverage artifacts
+coverage/
+
+# Broker exports, databases & dumps (force-add synthetic fixtures only)
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.db
+*.db-*
+*.sqlite3
+*.sqlite-*
+*.dump
+*.bak
+*.sql.gz
+
+# Key stores & credentials
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+credentials*.json
+.npmrc
+
+# Local tool binaries
+.tools/

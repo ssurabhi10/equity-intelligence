@@ -1,0 +1,27 @@
+{
+  "_synthetic": true,
+  "symbol": "DEMO001",
+  "from": "2000-01-15",
+  "to": "2000-01-11",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2000-01-28",
+      "actionType": "BONUS",
+      "purpose": "SYNTHETIC CORPORATE ACTION",
+      "adjustmentFactor": 1
+    },
+    {
+      "exDate": "2000-01-25",
+      "actionType": "DIVIDEND",
+      "purpose": "SYNTHETIC CORPORATE ACTION",
+      "adjustmentFactor": 1
+    },
+    {
+      "exDate": "2000-01-24",
+      "actionType": "DIVIDEND",
+      "purpose": "SYNTHETIC CORPORATE ACTION",
+      "adjustmentFactor": 1
+    }
+  ]
+}

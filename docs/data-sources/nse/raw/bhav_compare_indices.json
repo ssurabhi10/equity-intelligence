@@ -1,0 +1,47 @@
+{
+  "_synthetic": true,
+  "date": "2000-01-14",
+  "base_date": "2000-01-04",
+  "months": 6,
+  "indices": [
+    {
+      "index": "DEMO INDEX 001",
+      "base_close": 401.5,
+      "close": 710.72,
+      "return_pct": 0.67,
+      "volatility_annualised_pct": 0.93,
+      "max_drawdown_pct": -0.7,
+      "daily_observations": 125,
+      "pe": 251.81,
+      "pb": 649.44,
+      "div_yield_pct": 0.03
+    },
+    {
+      "index": "DEMO INDEX 002",
+      "base_close": 198.69,
+      "close": 909.65,
+      "return_pct": -3.9,
+      "volatility_annualised_pct": 4.53,
+      "max_drawdown_pct": 1.39,
+      "daily_observations": 125,
+      "pe": 890.19,
+      "pb": 668.31,
+      "div_yield_pct": -3.65
+    },
+    {
+      "index": "DEMO INDEX 003",
+      "base_close": 529.98,
+      "close": 755.19,
+      "return_pct": 3.81,
+      "volatility_annualised_pct": -4.76,
+      "max_drawdown_pct": -4.23,
+      "daily_observations": 125,
+      "pe": 628.99,
+      "pb": 229.74,
+      "div_yield_pct": -0.82
+    }
+  ],
+  "best_performer": "DEMO INDEX 001",
+  "worst_performer": "DEMO INDEX 003",
+  "method": "return_pct: close-to-close price change from base_date to date, same two dates for every index, dividends excluded. volatility_annualised_pct: sample standard deviation of NSE daily changes in the window x sqrt(252). max_drawdown_pct: largest peak-to-trough fall in closing value within the window. pe / pb / div_yield_pct: as published by NSE on date."
+}

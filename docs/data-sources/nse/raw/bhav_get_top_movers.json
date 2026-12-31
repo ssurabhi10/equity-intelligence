@@ -1,0 +1,54 @@
+{
+  "_synthetic": true,
+  "date": "2000-01-20",
+  "requested_date": "2000-01-11",
+  "direction": "SYNTHETIC",
+  "count": 5,
+  "stocks": [
+    {
+      "volume": 51778,
+      "prev_close": 109.24,
+      "low": 74055,
+      "pct_change": 4.35,
+      "high": 48274,
+      "symbol": "DEMO024",
+      "close": 61611
+    },
+    {
+      "volume": 19371,
+      "prev_close": 500.6,
+      "low": 625.88,
+      "pct_change": -2.74,
+      "high": 152.23,
+      "symbol": "DEMO025",
+      "close": 931.99
+    },
+    {
+      "volume": 81,
+      "prev_close": 66013,
+      "low": 4169,
+      "pct_change": 0.81,
+      "high": 37753,
+      "symbol": "DEMO026",
+      "close": 26648
+    },
+    {
+      "volume": 71,
+      "prev_close": 79409,
+      "low": 2820,
+      "pct_change": 1.87,
+      "high": 63548,
+      "symbol": "DEMO027",
+      "close": 92790
+    },
+    {
+      "volume": 70,
+      "prev_close": 70,
+      "low": 12,
+      "pct_change": 3.86,
+      "high": 71,
+      "symbol": "DEMO028",
+      "close": 98
+    }
+  ]
+}

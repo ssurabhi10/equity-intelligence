@@ -1,0 +1,12 @@
+#!/bin/sh
+# Scan staged changes for secrets. Fails closed if gitleaks is unavailable.
+root=$(git rev-parse --show-toplevel) || exit 1
+if command -v gitleaks >/dev/null 2>&1; then
+  scanner=gitleaks
+elif [ -x "$root/.tools/gitleaks" ]; then
+  scanner="$root/.tools/gitleaks"
+else
+  echo "pre-commit: gitleaks not found. Install it (see README.md)." >&2
+  exit 1
+fi
+exec "$scanner" git --pre-commit --staged --redact --no-banner "$root"

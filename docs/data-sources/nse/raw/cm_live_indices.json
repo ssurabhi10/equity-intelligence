@@ -1,0 +1,131 @@
+{
+  "_synthetic": true,
+  "nseTimestamp": "03-Jan-2000 15:40:00",
+  "updatedAt": "2000-01-03T10:00:00.000000000Z",
+  "returned": 18,
+  "indices": {
+    "broad": [
+      {
+        "indexName": "DEMO INDEX 031",
+        "last": 189.84,
+        "previousClose": 688.29,
+        "change": -0.48,
+        "percChange": -2.03,
+        "open": 149.74,
+        "high": 13105,
+        "low": 998.63,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 032",
+        "last": 757.71,
+        "previousClose": 237.7,
+        "change": -2.29,
+        "percChange": 3.88,
+        "open": 879.09,
+        "high": 874.95,
+        "low": 750.39,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 033",
+        "last": 222.73,
+        "previousClose": 123.43,
+        "change": -0.64,
+        "percChange": 2.04,
+        "open": 186.4,
+        "high": 542.2,
+        "low": 834.6,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 034",
+        "last": 850.62,
+        "previousClose": 765.51,
+        "change": 2.95,
+        "percChange": 3.93,
+        "open": 588.46,
+        "high": 935.06,
+        "low": 757.83,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 003",
+        "last": 564.41,
+        "previousClose": 583.32,
+        "change": 2.76,
+        "percChange": -0.03,
+        "open": 453.29,
+        "high": 28408,
+        "low": 927.94,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 035",
+        "last": 899.28,
+        "previousClose": 797.61,
+        "change": 3.32,
+        "percChange": -0.83,
+        "open": 717.23,
+        "high": 292.2,
+        "low": 666.89,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 036",
+        "last": 445.65,
+        "previousClose": 851.18,
+        "change": -2.67,
+        "percChange": 4.77,
+        "open": 100.18,
+        "high": 629.58,
+        "low": 400.24,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 017",
+        "last": 353.9,
+        "previousClose": 853.54,
+        "change": -2.52,
+        "percChange": 2.24,
+        "open": 321.68,
+        "high": 467.87,
+        "low": 343.95,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 037",
+        "last": 188.1,
+        "previousClose": 936.6,
+        "change": -1.62,
+        "percChange": -2.43,
+        "open": 312.84,
+        "high": 573.15,
+        "low": 703.2,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 038",
+        "last": 792.09,
+        "previousClose": 280.48,
+        "change": 3.35,
+        "percChange": 2.74,
+        "open": 628.55,
+        "high": 388.62,
+        "low": 528.62,
+        "timeVal": "03-Jan-2000 15:40:00"
+      },
+      {
+        "indexName": "DEMO INDEX 039",
+        "last": 407.98,
+        "previousClose": 132.94,
+        "change": 1.42,
+        "percChange": -0.72,
+        "open": 571.49,
+        "high": 337.37,
+        "low": 663.52,
+        "timeVal": "03-Jan-2000 15:40:00"
+      }
+    ]
+  }
+}

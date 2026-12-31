@@ -1,0 +1,68 @@
+{
+  "_synthetic": true,
+  "date": "2000-01-21",
+  "benchmarks": {
+    "Nifty 50": {
+      "close": 529.87,
+      "change_pct": 0.43
+    },
+    "Nifty Next 50": {
+      "close": 934.35,
+      "change_pct": -4.33
+    },
+    "Nifty 500": {
+      "close": 628.26,
+      "change_pct": -2.2
+    },
+    "NIFTY Midcap 100": {
+      "close": 757.56,
+      "change_pct": 2.12
+    },
+    "NIFTY Smallcap 100": {
+      "close": 528.59,
+      "change_pct": -1.21
+    }
+  },
+  "index_breadth": {
+    "up": 45,
+    "down": 37,
+    "unchanged": 0,
+    "up_pct": -4.03,
+    "reading": "SYNTHETIC",
+    "equity_indices": 84
+  },
+  "stock_breadth": {
+    "up": 48343,
+    "down": 31905,
+    "unchanged": 0.75,
+    "up_pct": 2.5,
+    "reading": "SYNTHETIC",
+    "stocks": 52457
+  },
+  "india_vix": {
+    "level": 311.42,
+    "change_1d_pct": 4.44,
+    "vs_1w_ago": {
+      "change_pct": -3.36,
+      "base_level": 452.74,
+      "base_date": "2000-01-11",
+      "direction": "SYNTHETIC"
+    },
+    "vs_1m_ago": {
+      "change_pct": -3.6,
+      "base_level": 149.89,
+      "base_date": "2000-01-14",
+      "direction": "SYNTHETIC"
+    },
+    "range": {
+      "min": 901.77,
+      "max": 591.03,
+      "mean": 280.72,
+      "percentile": 4.29,
+      "window_from": "2000-01-26",
+      "window_to": "2000-01-23",
+      "trading_days": 246
+    }
+  },
+  "method": "index_breadth counts NSE equity indices by sign of NSE's published daily change. stock_breadth counts mainboard stocks (series EQ, BE, BZ) by close vs previous close. breadth reading: 'broad advance' when 60% or more rose, 'broad decline' when 40% or fewer rose, otherwise 'mixed'. india_vix changes compare the closing level with the last trading day on or before 1 week / 1 month earlier; percentile is the share of days in the window shown on which VIX closed lower. These are descriptive statistics, not a forecast."
+}

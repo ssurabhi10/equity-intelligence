@@ -1,0 +1,131 @@
+{
+  "_synthetic": true,
+  "index": "gainers",
+  "updatedAt": "2000-01-03T10:00:00.000000000Z",
+  "data": {
+    "legends": [
+      [
+        "NIFTY",
+        "NIFTY 50"
+      ],
+      [
+        "BANKNIFTY",
+        "BANK NIFTY"
+      ],
+      [
+        "NIFTYNEXT50",
+        "NIFTY NEXT 50"
+      ],
+      [
+        "SecGtr20",
+        "Securities > Rs 20"
+      ],
+      [
+        "SecLwr20",
+        "Securities < Rs 20"
+      ],
+      [
+        "FOSec",
+        "F&O Securities"
+      ],
+      [
+        "allSec",
+        "All Securities"
+      ]
+    ],
+    "NIFTY": {
+      "data": [
+        {
+          "symbol": "DEMO069",
+          "series": "EQ",
+          "open_price": 56959,
+          "high_price": 611.92,
+          "low_price": 13964,
+          "ltp": 240.78,
+          "nearWKH": 435.1,
+          "nearWKL": 602.44,
+          "prev_price": 90601,
+          "net_price": 782.29,
+          "trade_quantity": "74.96 L",
+          "turnover": "21.18 Cr",
+          "market_type": "N",
+          "ca_ex_dt": "04-Jan-2000",
+          "ca_purpose": "SYNTHETIC CORPORATE ACTION",
+          "perChange": 4.68
+        },
+        {
+          "symbol": "DEMO071",
+          "series": "EQ",
+          "open_price": 892.86,
+          "high_price": 498.7,
+          "low_price": 746.34,
+          "ltp": 988.57,
+          "nearWKH": 598.84,
+          "nearWKL": 526.91,
+          "prev_price": 96288,
+          "net_price": 898.78,
+          "trade_quantity": "63.70 L",
+          "turnover": "98.39 Cr",
+          "market_type": "N",
+          "ca_ex_dt": "16-Jan-2000",
+          "ca_purpose": "SYNTHETIC CORPORATE ACTION",
+          "perChange": 2.31
+        },
+        {
+          "symbol": "DEMO073",
+          "series": "EQ",
+          "open_price": 73799,
+          "high_price": 25210,
+          "low_price": 32763,
+          "ltp": 23528,
+          "nearWKH": 417.26,
+          "nearWKL": 813.34,
+          "prev_price": 35597,
+          "net_price": 453,
+          "trade_quantity": "62.29 L",
+          "turnover": "79.38 Cr",
+          "market_type": "N",
+          "ca_ex_dt": "01-Jan-2000",
+          "ca_purpose": "SYNTHETIC CORPORATE ACTION",
+          "perChange": 0.75
+        },
+        {
+          "symbol": "DEMO090",
+          "series": "EQ",
+          "open_price": 58576,
+          "high_price": 691.95,
+          "low_price": 399.81,
+          "ltp": 53627,
+          "nearWKH": 541.76,
+          "nearWKL": 377.31,
+          "prev_price": 631.53,
+          "net_price": 818.91,
+          "trade_quantity": "36.93 L",
+          "turnover": "30.79 Cr",
+          "market_type": "N",
+          "ca_ex_dt": "21-Jan-2000",
+          "ca_purpose": "SYNTHETIC CORPORATE ACTION",
+          "perChange": 3.75
+        },
+        {
+          "symbol": "DEMO091",
+          "series": "EQ",
+          "open_price": 12,
+          "high_price": 519.07,
+          "low_price": 36,
+          "ltp": 142.46,
+          "nearWKH": 388.27,
+          "nearWKL": 266.31,
+          "prev_price": 648.57,
+          "net_price": 233.48,
+          "trade_quantity": "35.59 L",
+          "turnover": "44.89 Cr",
+          "market_type": "N",
+          "ca_ex_dt": "07-Jan-2000",
+          "ca_purpose": "SYNTHETIC CORPORATE ACTION",
+          "perChange": 0.52
+        }
+      ]
+    }
+  }
+}
